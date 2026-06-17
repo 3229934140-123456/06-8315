@@ -1,0 +1,153 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-md;
+  box-shadow: $shadow-card;
+  transition: all $transition-base;
+
+  &:active {
+    transform: scale(0.98);
+    box-shadow: $shadow-card-hover;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: $spacing-md;
+}
+
+.courseInfo {
+  flex: 1;
+}
+
+.courseName {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-xs;
+  @include text-ellipsis;
+}
+
+.tagRow {
+  display: flex;
+  gap: $spacing-sm;
+  align-items: center;
+}
+
+.typeTag {
+  padding: 4rpx 12rpx;
+  border-radius: $radius-sm;
+  font-size: $font-size-xs;
+  color: $color-text-white;
+  white-space: nowrap;
+
+  &.yoga {
+    background: $color-yoga;
+  }
+  &.cycling {
+    background: $color-cycling;
+  }
+  &.personal {
+    background: $color-personal;
+  }
+  &.aerobic {
+    background: $color-aerobic;
+  }
+}
+
+.difficultyTag {
+  padding: 4rpx 12rpx;
+  border-radius: $radius-sm;
+  font-size: $font-size-xs;
+  background: rgba(255, 107, 53, 0.1);
+  color: $color-primary;
+  white-space: nowrap;
+}
+
+.timeInfo {
+  text-align: right;
+}
+
+.time {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-primary;
+}
+
+.duration {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  margin-top: 4rpx;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.coachInfo {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.avatar {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: $radius-round;
+  background: $color-bg-page;
+}
+
+.coachDetail {
+  display: flex;
+  flex-direction: column;
+}
+
+.coachName {
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+}
+
+.rating {
+  font-size: $font-size-xs;
+  color: $color-warning;
+}
+
+.capacityInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.capacity {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.location {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: 4rpx;
+}
+
+.progressBar {
+  height: 6rpx;
+  background: $color-bg-page;
+  border-radius: $radius-xs;
+  margin-top: $spacing-md;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, $color-primary, $color-primary-light);
+  border-radius: $radius-xs;
+  transition: width $transition-base;
+}

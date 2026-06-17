@@ -1,0 +1,145 @@
+@use '../../styles/variables.scss' as *;
+
+.card {
+  background: $color-bg-card;
+  border-radius: $radius-xl;
+  padding: $spacing-4;
+  margin-bottom: $spacing-4;
+  box-shadow: $shadow-card;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-3;
+}
+
+.typeTag {
+  padding: $spacing-1 $spacing-3;
+  border-radius: $radius-full;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+}
+
+.statusTag {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: $spacing-3;
+}
+
+.left {
+  flex: 1;
+}
+
+.courseName {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  display: block;
+  margin-bottom: $spacing-2;
+}
+
+.infoRow {
+  margin-bottom: $spacing-1;
+}
+
+.time {
+  font-size: $font-size-base;
+  color: $color-text-secondary;
+}
+
+.location {
+  font-size: $font-size-base;
+  color: $color-text-secondary;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+}
+
+.bookingInfo {
+  text-align: right;
+}
+
+.bookingCount {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+}
+
+.current {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-primary;
+}
+
+.total {
+  font-size: $font-size-base;
+  color: $color-text-tertiary;
+}
+
+.bookingLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.progressBar {
+  height: 8px;
+  background: $color-bg-page;
+  border-radius: $radius-full;
+  overflow: hidden;
+  margin-bottom: $spacing-3;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, $color-primary 0%, $color-primary-light 100%);
+  border-radius: $radius-full;
+  transition: width 0.3s ease;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: $spacing-3;
+  border-top: $border-width $border-style $color-divider;
+}
+
+.coachInfo {
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+}
+
+.coachAvatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: $color-bg-page;
+}
+
+.coachText {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-1;
+}
+
+.coachName {
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.arrow {
+  font-size: $font-size-xxl;
+  color: $color-text-tertiary;
+}

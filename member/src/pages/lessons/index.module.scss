@@ -1,0 +1,103 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding: 0 $page-padding $spacing-xl;
+}
+
+.summaryCard {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  border-radius: $radius-xl;
+  padding: $spacing-xl;
+  margin: $spacing-lg 0;
+  box-shadow: 0 8rpx 24rpx rgba(255, 107, 53, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summaryInfo {
+  flex: 1;
+}
+
+.summaryLabel {
+  font-size: $font-size-md;
+  color: $color-text-white;
+  opacity: 0.9;
+  margin-bottom: $spacing-xs;
+}
+
+.summaryValue {
+  font-size: 80rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  line-height: 1;
+}
+
+.summarySub {
+  font-size: $font-size-sm;
+  color: $color-text-white;
+  opacity: 0.8;
+  margin-top: $spacing-sm;
+}
+
+.warningBadge {
+  background: rgba(255, 255, 255, 0.2);
+  color: $color-text-white;
+  padding: $spacing-xs $spacing-md;
+  border-radius: $radius-button;
+  font-size: $font-size-sm;
+  margin-top: $spacing-sm;
+  display: inline-block;
+}
+
+.buyButton {
+  @include button-reset;
+  padding: $spacing-md $spacing-xl;
+  height: auto;
+  background: rgba(255, 255, 255, 0.2);
+  color: $color-text-white;
+  border-radius: $radius-button;
+  font-size: $font-size-md;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  &:active {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(0.98);
+  }
+}
+
+.section {
+  margin-top: $spacing-lg;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.seeAll {
+  font-size: $font-size-sm;
+  color: $color-primary;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  padding: $spacing-xl;
+  color: $color-text-tertiary;
+  font-size: $font-size-sm;
+}
+
+.packageList {
+  padding-bottom: $spacing-xl;
+}

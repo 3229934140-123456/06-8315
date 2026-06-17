@@ -1,0 +1,263 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.header {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  padding: $spacing-6 $spacing-4;
+}
+
+.title {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  display: block;
+  margin-bottom: $spacing-1;
+}
+
+.subtitle {
+  font-size: $font-size-base;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.statsCard {
+  background: $color-bg-card;
+  border-radius: $radius-xl;
+  margin: -$spacing-4 $spacing-4 $spacing-4;
+  padding: $spacing-5;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: $shadow-card;
+}
+
+.statsItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-2;
+}
+
+.statsValue {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-primary;
+}
+
+.statsLabel {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.statsDivider {
+  width: 1px;
+  height: 60px;
+  background: $color-divider;
+}
+
+.tabs {
+  display: flex;
+  background: $color-bg-card;
+  padding: $spacing-2;
+  margin: 0 $spacing-4 $spacing-4;
+  border-radius: $radius-xl;
+  gap: $spacing-2;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: $spacing-3;
+  border-radius: $radius-lg;
+  font-size: $font-size-base;
+  color: $color-text-secondary;
+  transition: all 0.2s ease;
+}
+
+.activeTab {
+  background: $color-primary;
+  color: $color-text-white;
+  font-weight: $font-weight-medium;
+}
+
+.content {
+  height: calc(100vh - 420px);
+  padding: 0 $spacing-4;
+}
+
+.scanContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: $spacing-8 $spacing-4;
+}
+
+.scanArea {
+  width: 500px;
+  height: 500px;
+  border: 4px dashed $color-primary;
+  border-radius: $radius-xl;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: $spacing-8;
+  background: rgba(22, 93, 255, 0.05);
+}
+
+.scanIcon {
+  font-size: 120px;
+  margin-bottom: $spacing-4;
+}
+
+.scanTitle {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-2;
+}
+
+.scanDesc {
+  font-size: $font-size-base;
+  color: $color-text-secondary;
+}
+
+.scanBtn {
+  @include button-reset;
+  width: 100%;
+  padding: $spacing-4;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-card;
+
+  &:active {
+    transform: scale(0.98);
+    opacity: 0.9;
+  }
+}
+
+.manualContent {
+  padding: $spacing-4;
+}
+
+.inputGroup {
+  margin-bottom: $spacing-6;
+}
+
+.inputLabel {
+  font-size: $font-size-base;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+  display: block;
+  margin-bottom: $spacing-2;
+}
+
+.input {
+  width: 100%;
+  padding: $spacing-4;
+  background: $color-bg-card;
+  border: 2px solid $color-border;
+  border-radius: $radius-lg;
+  font-size: $font-size-lg;
+  transition: border-color 0.2s ease;
+
+  &:focus {
+    border-color: $color-primary;
+  }
+}
+
+.submitBtn {
+  @include button-reset;
+  width: 100%;
+  padding: $spacing-4;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-card;
+
+  &:active {
+    transform: scale(0.98);
+    opacity: 0.9;
+  }
+}
+
+.tip {
+  margin-top: $spacing-6;
+  padding: $spacing-4;
+  background: rgba(22, 93, 255, 0.1);
+  border-radius: $radius-lg;
+}
+
+.tipText {
+  font-size: $font-size-sm;
+  color: $color-primary;
+}
+
+.recordsContent {
+  padding-bottom: $spacing-8;
+}
+
+.scheduleItem {
+  background: $color-bg-card;
+  border-radius: $radius-xl;
+  padding: $spacing-4;
+  margin-bottom: $spacing-3;
+  box-shadow: $shadow-sm;
+}
+
+.scheduleHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-2;
+}
+
+.scheduleName {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.scheduleTime {
+  font-size: $font-size-base;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+}
+
+.scheduleInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.scheduleLocation {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.scheduleCount {
+  font-size: $font-size-sm;
+  color: $color-success;
+  font-weight: $font-weight-medium;
+}
+
+.loginPrompt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.loginText {
+  font-size: $font-size-lg;
+  color: $color-text-secondary;
+}

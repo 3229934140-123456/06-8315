@@ -1,0 +1,94 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.card {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-4;
+  margin-bottom: $spacing-3;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  box-shadow: $shadow-sm;
+}
+
+.left {
+  display: flex;
+  gap: $spacing-3;
+  flex: 1;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: $radius-lg;
+  background: $color-bg-page;
+  flex-shrink: 0;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-1;
+  flex: 1;
+}
+
+.name {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.phone {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.checkInTime {
+  font-size: $font-size-xs;
+  color: $color-success;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: $spacing-3;
+}
+
+.status {
+  padding: $spacing-1 $spacing-3;
+  border-radius: $radius-full;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+}
+
+.actions {
+  display: flex;
+  gap: $spacing-2;
+}
+
+.actionBtn {
+  @include button-reset;
+  padding: $spacing-2 $spacing-4;
+  border-radius: $radius-md;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  line-height: 1;
+  transition: all 0.2s ease;
+
+  &:active {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+}
+
+.checkInBtn {
+  background: $color-primary;
+  color: $color-text-white;
+}
+
+.noShowBtn {
+  background: rgba(245, 63, 63, 0.1);
+  color: $color-error;
+}

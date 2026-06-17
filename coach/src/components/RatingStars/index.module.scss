@@ -1,0 +1,47 @@
+@use '../../styles/variables.scss' as *;
+
+.ratingStars {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+}
+
+.star {
+  color: $color-border;
+  line-height: 1;
+}
+
+.full {
+  color: $color-warning;
+}
+
+.half {
+  color: $color-warning;
+  position: relative;
+
+  &::after {
+    content: '☆';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 50%;
+    overflow: hidden;
+    color: $color-border;
+  }
+}
+
+.empty {
+  color: $color-border;
+}
+
+.ratingText {
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  margin-left: $spacing-1;
+}

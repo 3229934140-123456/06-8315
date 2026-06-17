@@ -1,0 +1,159 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-md;
+  box-shadow: $shadow-card;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.courseName {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  @include text-ellipsis;
+  flex: 1;
+}
+
+.statusTag {
+  padding: 6rpx 16rpx;
+  border-radius: $radius-sm;
+  font-size: $font-size-xs;
+  white-space: nowrap;
+
+  &.confirmed {
+    background: rgba(0, 180, 42, 0.1);
+    color: $color-success;
+  }
+  &.completed {
+    background: rgba(22, 93, 255, 0.1);
+    color: $color-info;
+  }
+  &.cancelled {
+    background: rgba(201, 205, 212, 0.3);
+    color: $color-text-tertiary;
+  }
+  &.pending {
+    background: rgba(255, 125, 0, 0.1);
+    color: $color-warning;
+  }
+  &.no_show {
+    background: rgba(245, 63, 63, 0.1);
+    color: $color-error;
+  }
+}
+
+.content {
+  display: flex;
+  gap: $spacing-lg;
+  margin-bottom: $spacing-md;
+}
+
+.dateSection {
+  text-align: center;
+  padding-right: $spacing-lg;
+  border-right: 1px solid $color-divider;
+  min-width: 120rpx;
+}
+
+.date {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-primary;
+}
+
+.weekDay {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.infoSection {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+}
+
+.infoLabel {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  min-width: 60rpx;
+}
+
+.infoValue {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  flex: 1;
+}
+
+.coachInfo {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.avatar {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: $radius-round;
+  background: $color-bg-page;
+}
+
+.coachName {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.actionSection {
+  display: flex;
+  gap: $spacing-sm;
+  padding-top: $spacing-md;
+  border-top: 1px solid $color-divider;
+}
+
+.actionButton {
+  @include button-reset;
+  flex: 1;
+  height: $button-height-md;
+  border-radius: $radius-button;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.98);
+  }
+
+  &.primary {
+    background: linear-gradient(135deg, $color-primary, $color-primary-light);
+    color: $color-text-white;
+    border: none;
+  }
+
+  &.secondary {
+    background: $color-bg-page;
+    color: $color-text-secondary;
+    border: 1px solid $color-border;
+  }
+
+  &.outline {
+    background: transparent;
+    color: $color-primary;
+    border: 1px solid $color-primary;
+  }
+}

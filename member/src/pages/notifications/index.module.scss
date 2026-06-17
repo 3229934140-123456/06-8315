@@ -1,0 +1,75 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding: 0 $page-padding $spacing-xl;
+}
+
+.notificationList {
+  padding: $spacing-md 0;
+}
+
+.notificationItem {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-md;
+  box-shadow: $shadow-card;
+  border-left: 6rpx solid transparent;
+  transition: all $transition-base;
+
+  &.unread {
+    border-left-color: $color-primary;
+    background: linear-gradient(90deg, rgba(255, 107, 53, 0.05) 0%, $color-bg-card 10%);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.notificationHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: $spacing-sm;
+}
+
+.notificationType {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.typeIcon {
+  font-size: 32rpx;
+}
+
+.typeTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.unreadDot {
+  width: 16rpx;
+  height: 16rpx;
+  background: $color-primary;
+  border-radius: $radius-round;
+}
+
+.notificationTime {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.notificationContent {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+}
+
+.empty {
+  padding-top: 200rpx;
+}

@@ -1,0 +1,293 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding-bottom: 120px;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.loadingText {
+  font-size: $font-size-lg;
+  color: $color-text-secondary;
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.banner {
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+}
+
+.bannerImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bannerOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.7) 100%);
+}
+
+.bannerContent {
+  position: absolute;
+  bottom: $spacing-6;
+  left: $spacing-4;
+  right: $spacing-4;
+}
+
+.typeTag {
+  display: inline-block;
+  padding: $spacing-1 $spacing-3;
+  border-radius: $radius-full;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  margin-bottom: $spacing-2;
+}
+
+.courseName {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  display: block;
+  margin-bottom: $spacing-2;
+}
+
+.courseTime {
+  font-size: $font-size-base;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.content {
+  height: calc(100vh - 520px);
+  padding: $spacing-4;
+}
+
+.infoCard {
+  background: $color-bg-card;
+  border-radius: $radius-xl;
+  padding: $spacing-5;
+  margin-bottom: $spacing-4;
+  box-shadow: $shadow-card;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $spacing-3 0;
+  border-bottom: $border-width $border-style $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.infoLabel {
+  font-size: $font-size-base;
+  color: $color-text-secondary;
+}
+
+.infoValue {
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.highlight {
+  color: $color-primary;
+  font-weight: $font-weight-bold;
+  font-size: $font-size-lg;
+}
+
+.success {
+  color: $color-success;
+  font-weight: $font-weight-bold;
+  font-size: $font-size-lg;
+}
+
+.coachCard {
+  background: $color-bg-card;
+  border-radius: $radius-xl;
+  padding: $spacing-5;
+  margin-bottom: $spacing-4;
+  box-shadow: $shadow-sm;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-3;
+  display: block;
+}
+
+.description {
+  font-size: $font-size-base;
+  color: $color-text-secondary;
+  line-height: 1.8;
+}
+
+.attendanceSection {
+  background: $color-bg-card;
+  border-radius: $radius-xl;
+  padding: $spacing-5;
+  margin-bottom: $spacing-4;
+  box-shadow: $shadow-sm;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-4;
+}
+
+.attendanceTabs {
+  display: flex;
+  gap: $spacing-1;
+  background: $color-bg-page;
+  padding: $spacing-1;
+  border-radius: $radius-lg;
+}
+
+.attendanceTab {
+  padding: $spacing-2 $spacing-3;
+  border-radius: $radius-md;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  transition: all 0.2s ease;
+}
+
+.activeTab {
+  background: $color-primary;
+  color: $color-text-white;
+  font-weight: $font-weight-medium;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: $color-bg-card;
+  padding: $spacing-4;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}
+
+.footerBtn {
+  @include button-reset;
+  width: 100%;
+  padding: $spacing-4;
+  border-radius: $radius-xl;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  transition: all 0.2s ease;
+
+  &:active {
+    transform: scale(0.98);
+    opacity: 0.9;
+  }
+}
+
+.secondaryBtn {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+  box-shadow: $shadow-card;
+}
+
+.qrModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: $spacing-8;
+}
+
+.qrContent {
+  background: $color-bg-card;
+  border-radius: $radius-xxl;
+  padding: $spacing-8;
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.qrTitle {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-6;
+}
+
+.qrCode {
+  width: 400px;
+  height: 400px;
+  background: $color-bg-page;
+  border-radius: $radius-xl;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: $spacing-4;
+  border: 2px dashed $color-primary;
+}
+
+.qrIcon {
+  font-size: 160px;
+}
+
+.qrData {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-bottom: $spacing-4;
+  word-break: break-all;
+  text-align: center;
+}
+
+.qrTip {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  margin-bottom: $spacing-6;
+}
+
+.closeBtn {
+  @include button-reset;
+  width: 100%;
+  padding: $spacing-4;
+  background: $color-bg-page;
+  color: $color-text-primary;
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  border-radius: $radius-xl;
+
+  &:active {
+    background: $color-bg-hover;
+  }
+}

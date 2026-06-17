@@ -1,0 +1,104 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.header {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  padding: $spacing-6 $spacing-4 $spacing-8;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-1;
+}
+
+.greeting {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}
+
+.subGreeting {
+  font-size: $font-size-base;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.statsContainer {
+  padding: 0 $spacing-4;
+  margin-top: -$spacing-4;
+}
+
+.statsSwiper {
+  height: 180px;
+}
+
+.statCard {
+  border-radius: $radius-xl;
+  padding: $spacing-5;
+  margin-right: $spacing-2;
+  box-shadow: $shadow-card;
+}
+
+.statBlue {
+  background: linear-gradient(135deg, #165DFF 0%, #4080FF 100%);
+}
+
+.statOrange {
+  background: linear-gradient(135deg, #FF7D00 0%, #FF9A2E 100%);
+}
+
+.statGreen {
+  background: linear-gradient(135deg, #00B42A 0%, #23C343 100%);
+}
+
+.statContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+.statLabel {
+  font-size: $font-size-base;
+  color: rgba(255, 255, 255, 0.8);
+  display: block;
+  margin-bottom: $spacing-2;
+}
+
+.statValue {
+  font-size: 64px;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  line-height: 1;
+}
+
+.statIcon {
+  font-size: 72px;
+  opacity: 0.6;
+}
+
+.content {
+  height: calc(100vh - 420px);
+  padding: $spacing-4;
+}
+
+.listContainer {
+  padding-bottom: $spacing-8;
+}
+
+.loginPrompt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.loginText {
+  font-size: $font-size-lg;
+  color: $color-text-secondary;
+}

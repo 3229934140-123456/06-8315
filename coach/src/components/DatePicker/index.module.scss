@@ -1,0 +1,65 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.datePicker {
+  background: $color-bg-card;
+  padding: $spacing-4 0;
+  border-bottom: $border-width $border-style $color-divider;
+}
+
+.scrollView {
+  @include scroll-x-container;
+}
+
+.datesContainer {
+  @include scroll-x-item;
+  display: flex;
+  gap: $spacing-3;
+  padding: 0 $spacing-4;
+}
+
+.dateItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: $spacing-3 $spacing-4;
+  border-radius: $radius-lg;
+  min-width: 120px;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.selected {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+}
+
+.weekDay {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  margin-bottom: $spacing-1;
+}
+
+.date {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.selectedText {
+  color: $color-text-white;
+}
+
+.today {
+  color: $color-primary;
+}
+
+.indicator {
+  position: absolute;
+  bottom: -$spacing-2;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: $color-primary;
+}

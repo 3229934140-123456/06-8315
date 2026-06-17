@@ -1,0 +1,22 @@
+{
+  "name": "gym-management-system",
+  "version": "1.0.0",
+  "description": "健身房课程预约和会员管理系统",
+  "private": true,
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:admin": "cd admin && npm start",
+    "dev:member": "cd member && npm run dev:weapp",
+    "dev:coach": "cd coach && npm run dev:weapp",
+    "dev:member-h5": "cd member && npm run dev:h5",
+    "dev:coach-h5": "cd coach && npm run dev:h5",
+    "install:all": "npm run install:server && npm run install:admin && npm run install:member && npm run install:coach",
+    "install:server": "cd server && npm install",
+    "install:admin": "cd admin && npm install",
+    "install:member": "cd member && npm install",
+    "install:coach": "cd coach && npm install"
+  },
+  "keywords": ["gym", "management", "booking"],
+  "author": "",
+  "license": "ISC"
+}

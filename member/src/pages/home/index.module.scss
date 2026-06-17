@@ -1,0 +1,119 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, rgba(255, 107, 53, 0.08) 0%, $color-bg-page 30%);
+  padding: 0 $page-padding $spacing-xl;
+}
+
+.header {
+  padding: $spacing-lg 0 $spacing-md;
+}
+
+.greeting {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-xs;
+}
+
+.subGreeting {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.memberCard {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  border-radius: $radius-xl;
+  padding: $spacing-lg;
+  margin-top: $spacing-lg;
+  box-shadow: 0 8rpx 24rpx rgba(255, 107, 53, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.memberInfo {
+  flex: 1;
+}
+
+.memberType {
+  font-size: $font-size-md;
+  color: $color-text-white;
+  opacity: 0.9;
+  margin-bottom: $spacing-xs;
+}
+
+.expireInfo {
+  font-size: $font-size-sm;
+  color: $color-text-white;
+  opacity: 0.85;
+}
+
+.renewButton {
+  @include button-reset;
+  padding: $spacing-sm $spacing-lg;
+  height: auto;
+  background: rgba(255, 255, 255, 0.2);
+  color: $color-text-white;
+  border-radius: $radius-button;
+  font-size: $font-size-sm;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  &:active {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(0.98);
+  }
+}
+
+.filterSection {
+  margin: $spacing-md 0;
+}
+
+.filterTags {
+  display: flex;
+  gap: $spacing-sm;
+  @include scroll-x-container;
+}
+
+.filterTag {
+  @include scroll-x-item(auto);
+  padding: $spacing-sm $spacing-lg;
+  background: $color-bg-card;
+  border-radius: $radius-button;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  border: 1px solid transparent;
+  margin-right: $spacing-sm;
+  transition: all $transition-base;
+  white-space: nowrap;
+
+  &.active {
+    background: rgba(255, 107, 53, 0.1);
+    color: $color-primary;
+    border-color: $color-primary;
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin: $spacing-lg 0 $spacing-md;
+}
+
+.courseList {
+  padding-bottom: $spacing-xl;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  padding: $spacing-xl;
+  color: $color-text-tertiary;
+  font-size: $font-size-sm;
+}

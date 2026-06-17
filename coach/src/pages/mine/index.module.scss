@@ -1,0 +1,277 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.loadingText {
+  font-size: $font-size-lg;
+  color: $color-text-secondary;
+}
+
+.loginPage {
+  min-height: 100vh;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loginContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: $spacing-16;
+}
+
+.loginIcon {
+  font-size: 160px;
+  margin-bottom: $spacing-6;
+}
+
+.loginTitle {
+  font-size: $font-size-xxxl;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  margin-bottom: $spacing-2;
+}
+
+.loginSubtitle {
+  font-size: $font-size-base;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: $spacing-12;
+}
+
+.loginBtn {
+  @include button-reset;
+  width: 400px;
+  padding: $spacing-4;
+  background: $color-text-white;
+  color: $color-primary;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-card;
+
+  &:active {
+    transform: scale(0.98);
+    opacity: 0.9;
+  }
+}
+
+.header {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  padding: $spacing-6 $spacing-4 $spacing-8;
+}
+
+.userInfo {
+  display: flex;
+  gap: $spacing-4;
+  margin-bottom: $spacing-4;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  background: $color-bg-page;
+  flex-shrink: 0;
+}
+
+.userText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: $spacing-2;
+}
+
+.userName {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+}
+
+.reviewCount {
+  font-size: $font-size-sm;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.userPhone {
+  font-size: $font-size-base;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.specialtyTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-2;
+}
+
+.specialtyTag {
+  padding: $spacing-1 $spacing-3;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: $radius-full;
+  font-size: $font-size-sm;
+  color: $color-text-white;
+}
+
+.statsSection {
+  background: $color-bg-card;
+  margin: -$spacing-4 $spacing-4 $spacing-4;
+  border-radius: $radius-xl;
+  padding: $spacing-5;
+  box-shadow: $shadow-card;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-4;
+  display: block;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-4;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-1;
+  padding: $spacing-4;
+  background: $color-bg-page;
+  border-radius: $radius-lg;
+}
+
+.statValue {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-primary;
+}
+
+.statLabel {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.introSection {
+  background: $color-bg-card;
+  margin: 0 $spacing-4 $spacing-4;
+  border-radius: $radius-xl;
+  padding: $spacing-5;
+  box-shadow: $shadow-sm;
+}
+
+.introText {
+  font-size: $font-size-base;
+  color: $color-text-secondary;
+  line-height: 1.8;
+}
+
+.menuSection {
+  background: $color-bg-card;
+  margin: 0 $spacing-4 $spacing-4;
+  border-radius: $radius-xl;
+  overflow: hidden;
+  box-shadow: $shadow-sm;
+}
+
+.menuItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $spacing-4 $spacing-5;
+  border-bottom: $border-width $border-style $color-divider;
+  transition: background 0.2s ease;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:active {
+    background: $color-bg-hover;
+  }
+}
+
+.menuLeft {
+  display: flex;
+  align-items: center;
+  gap: $spacing-4;
+}
+
+.menuIcon {
+  font-size: 40px;
+}
+
+.menuText {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-1;
+}
+
+.menuTitle {
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.menuDesc {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.menuArrow {
+  font-size: $font-size-xxl;
+  color: $color-text-tertiary;
+}
+
+.logoutSection {
+  padding: 0 $spacing-4;
+  margin-bottom: $spacing-6;
+}
+
+.logoutBtn {
+  @include button-reset;
+  width: 100%;
+  padding: $spacing-4;
+  background: rgba(245, 63, 63, 0.1);
+  color: $color-error;
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  border-radius: $radius-xl;
+
+  &:active {
+    background: rgba(245, 63, 63, 0.2);
+  }
+}
+
+.version {
+  text-align: center;
+  padding-bottom: $spacing-8;
+}
+
+.versionText {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}

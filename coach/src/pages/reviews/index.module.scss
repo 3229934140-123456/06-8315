@@ -1,0 +1,220 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.header {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  padding: $spacing-6 $spacing-4;
+}
+
+.scoreSection {
+  display: flex;
+  gap: $spacing-6;
+  margin-bottom: $spacing-6;
+}
+
+.scoreLeft {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 180px;
+}
+
+.scoreValue {
+  font-size: 96px;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  line-height: 1;
+  margin-bottom: $spacing-2;
+}
+
+.scoreLabel {
+  font-size: $font-size-sm;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: $spacing-2;
+}
+
+.scoreRight {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: $spacing-2;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+}
+
+.starLabel {
+  font-size: $font-size-sm;
+  color: $color-text-white;
+  width: 40px;
+}
+
+.ratingBar {
+  flex: 1;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: $radius-full;
+  overflow: hidden;
+}
+
+.ratingFill {
+  height: 100%;
+  background: $color-warning;
+  border-radius: $radius-full;
+  transition: width 0.3s ease;
+}
+
+.starCount {
+  font-size: $font-size-sm;
+  color: $color-text-white;
+  width: 40px;
+  text-align: right;
+}
+
+.statsRow {
+  display: flex;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: $radius-xl;
+  padding: $spacing-4;
+}
+
+.statItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-1;
+}
+
+.statValue {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+}
+
+.statLabel {
+  font-size: $font-size-xs;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.statDivider {
+  width: 1px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.content {
+  height: calc(100vh - 400px);
+  padding: $spacing-4;
+}
+
+.listContainer {
+  padding-bottom: $spacing-8;
+}
+
+.reviewCard {
+  background: $color-bg-card;
+  border-radius: $radius-xl;
+  padding: $spacing-4;
+  margin-bottom: $spacing-4;
+  box-shadow: $shadow-card;
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: $spacing-3;
+}
+
+.memberInfo {
+  display: flex;
+  gap: $spacing-3;
+}
+
+.memberAvatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: $color-bg-page;
+}
+
+.memberText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: $spacing-1;
+}
+
+.memberName {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.reviewDate {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.reviewRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: $spacing-2;
+}
+
+.badReviewTag {
+  padding: $spacing-1 $spacing-2;
+  background: rgba(245, 63, 63, 0.1);
+  color: $color-error;
+  border-radius: $radius-md;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+}
+
+.reviewContent {
+  padding-top: $spacing-3;
+  border-top: $border-width $border-style $color-divider;
+}
+
+.ratingDetail {
+  display: flex;
+  align-items: center;
+  gap: $spacing-2;
+  margin-bottom: $spacing-2;
+}
+
+.ratingLabel {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.reviewText {
+  font-size: $font-size-base;
+  color: $color-text-primary;
+  line-height: 1.8;
+  margin-top: $spacing-2;
+}
+
+.warningBox {
+  margin-top: $spacing-3;
+  padding: $spacing-3;
+  background: rgba(245, 63, 63, 0.1);
+  border-radius: $radius-lg;
+  border: 1px solid rgba(245, 63, 63, 0.2);
+}
+
+.warningText {
+  font-size: $font-size-sm;
+  color: $color-error;
+}
